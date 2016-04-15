@@ -5,12 +5,10 @@
 * Naucé López González
 * Jorge Riopedre Vega
 
-En esta sesión se discutirán continuará con el trabajo, se continúa con el reparto de tareas anterior.
+En esta sesión se discutirá y continuará con el trabajo, se continúa con el reparto de tareas anterior.
 
 ####Reparto
 
-* Ignacio Fernández Álvarez  -> Test Selenium para que funcionen en travis
-* Naucé López González       -> Modelo de dominio JPA y tests para la base de datos
+* Ignacio Fernández Álvarez  -> Configuración de una elección y votación online
+* Naucé López González       -> Recuento de votos físicos y sistema de comprobación de voto para la Mesa Electoral
 * Jorge Riopedre Vega        -> Parser excel y log de errores
-
-La base de datos en memoria H2, se serializará con MySQL (como en la anterior entrega).
